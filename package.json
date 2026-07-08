@@ -3,8 +3,8 @@
   "private": true,
   "version": "1.0.0",
   "scripts": {
-    "start": "node src/main.js",
-    "dev": "node --watch src/main.js"
+    "start": "node init && node src/main.js",
+    "dev": "node init && node --watch src/main.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.106.0",
